@@ -9,7 +9,6 @@ import {
   ChevronLeft,
   ChevronRight,
   HeartPulse,
-  Instagram,
   MapPin,
   Menu,
   MessageCircle,
@@ -444,12 +443,28 @@ function App() {
           <div className="hero-image" style={{ backgroundImage: `url(${heroImage})` }} />
           <div className="hero-overlay" />
           <div className="container hero-content">
-            <motion.div initial="hidden" animate="visible" custom={0} variants={reveal}>
+            <motion.div className="hero-quick-actions" initial="hidden" animate="visible" custom={0} variants={reveal}>
+              <a className="hero-quick-btn hero-quick-call" href="tel:+918870398235" aria-label="Call Surya Hospital at +91 88703 98235">
+                <span className="hero-quick-icon" aria-hidden="true"><Phone size={15} /></span>
+                <span>+91 88703 98235</span>
+              </a>
+              <a
+                className="hero-quick-btn hero-quick-whatsapp"
+                href="https://wa.me/918870398235"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Message Surya Hospital on WhatsApp"
+              >
+                <span className="hero-quick-icon" aria-hidden="true"><MessageCircle size={15} /></span>
+                <span>WhatsApp</span>
+              </a>
+            </motion.div>
+            <motion.div initial="hidden" animate="visible" custom={0.06} variants={reveal}>
               <span className="hero-kicker">
                 Pediatric care, thoughtfully delivered
               </span>
             </motion.div>
-            <motion.h1 className="hero-title" initial="hidden" animate="visible" custom={0.1} variants={reveal}>
+            <motion.h1 className="hero-title" initial="hidden" animate="visible" custom={0.12} variants={reveal}>
               <span className="hero-brand-primary">Surya</span>{' '}
               <span className="hero-brand-accent">Hospital</span>
             </motion.h1>
@@ -810,9 +825,6 @@ function App() {
         <div className="container footer-bottom">
           <span>© {new Date().getFullYear()} Surya Hospital. All rights reserved.</span>
           <span className="footer-caption">Care. Compassion. Confidence.</span>
-          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Surya Hospital on Instagram">
-            <Instagram size={17} />
-          </a>
         </div>
       </footer>
 
