@@ -1,0 +1,16 @@
+{
+  "name": "surya-hospital-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "project"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=vite-react-typescript-starter",
+    "build": "npm run build --workspace=vite-react-typescript-starter",
+    "lint": "npm run lint --workspace=vite-react-typescript-starter",
+    "preview": "npm run preview --workspace=vite-react-typescript-starter",
+    "typecheck": "npm run typecheck --workspace=vite-react-typescript-starter"
+  }
+}
