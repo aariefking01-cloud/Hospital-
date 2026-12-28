@@ -15,6 +15,7 @@ import {
   Phone,
   Sparkles,
   Stethoscope,
+  Wind,
   X,
 } from 'lucide-react';
 import { DoctorSection } from './components/DoctorSection';
@@ -64,6 +65,12 @@ const services: Array<{ number: string; title: string; text: string; icon: Lucid
     title: 'Child healthcare',
     text: "Compassionate guidance that supports your child's overall wellbeing through every growing stage.",
     icon: HeartPulse,
+  },
+  {
+    number: '03',
+    title: 'Pulmonology (Child & Adult)',
+    text: 'Specialized respiratory and lung care consultations for both children and adults, supporting easier breathing and lasting comfort.',
+    icon: Wind,
   },
 ];
 
@@ -807,6 +814,7 @@ function App() {
             <span>Services</span>
             <button type="button" onClick={() => scrollTo('services')}>Pediatric consultations</button>
             <button type="button" onClick={() => scrollTo('services')}>Child healthcare</button>
+            <button type="button" onClick={() => scrollTo('services')}>Pulmonology (Child & Adult)</button>
             <button type="button" onClick={() => scrollTo('appointment')}>Make an enquiry</button>
           </div>
           <div className="footer-column footer-contact">

@@ -98,8 +98,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .hero-kicker, .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--bronze-700); font-size: 11px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
 .hero-kicker { color: var(--bronze-300); }
 .hero-content h1, .hero-title { max-width: 980px; margin: 18px 0 18px; color: var(--white); font-size: clamp(54px, 8.8vw, 128px); font-weight: 800; letter-spacing: -.055em; line-height: .94; text-wrap: balance; }
-.hero-brand-primary { color: var(--white); text-shadow: 0 14px 40px rgba(0, 2, 46, .52); }
-.hero-brand-accent { background: linear-gradient(118deg, #f6e2b8 0%, #dfb57d 45%, #c18f54 100%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 12px 32px rgba(0, 2, 46, .48)); }
+.hero-brand-primary { color: #228b22; text-shadow: 0 10px 30px rgba(0, 2, 46, .6), 0 0 18px rgba(34, 139, 34, .22); }
+.hero-brand-accent { color: #228b22; text-shadow: 0 10px 30px rgba(0, 2, 46, .6), 0 0 18px rgba(34, 139, 34, .22); }
 .hero-content h1 em, h2 em { color: var(--bronze-300); font-style: normal; font-weight: 400; }
 .hero-tagline { max-width: 680px; margin: 0 0 16px; color: rgba(255,255,255,.92); font-size: clamp(20px, 2.4vw, 30px); font-weight: 600; letter-spacing: -.025em; line-height: 1.25; }
 .hero-tagline em { color: var(--bronze-300); font-style: normal; font-weight: 400; }

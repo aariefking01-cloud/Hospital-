@@ -99,7 +99,7 @@ export function DoctorSection({ onEnquire }: { onEnquire: () => void }) {
           </motion.blockquote>
         </motion.div>
 
-        {/* Center Column: Metallic Gold 30 Years of Care */}
+        {/* Center Column: Metallic Gold 35 Years of Care */}
         <motion.div
           className="doctor-col-metric"
           initial={
@@ -109,7 +109,7 @@ export function DoctorSection({ onEnquire }: { onEnquire: () => void }) {
           viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.82, delay: 0.14, ease: easeOut }}
         >
-          <div className="doctor-metric-visual" aria-label="30 years of care">
+          <div className="doctor-metric-visual" aria-label="35 years of care">
             <svg
               className="doctor-30-svg"
               viewBox="0 0 280 190"
@@ -159,7 +159,7 @@ export function DoctorSection({ onEnquire }: { onEnquire: () => void }) {
                   letterSpacing: '-0.06em',
                 }}
               >
-                30
+                35
               </text>
 
               <motion.g
