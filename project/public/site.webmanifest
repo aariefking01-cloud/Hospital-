@@ -1,0 +1,21 @@
+{
+  "name": "Surya Hospital",
+  "short_name": "Surya Hospital",
+  "description": "Compassionate pediatric consultations, child healthcare, and pulmonology in Cuddalore.",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#00022E",
+  "background_color": "#00022E",
+  "display": "standalone",
+  "start_url": "/"
+}
