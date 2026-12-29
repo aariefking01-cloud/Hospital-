@@ -479,7 +479,7 @@ function App() {
               Exceptional care. <em>A healthier tomorrow.</em>
             </motion.p>
             <motion.p className="hero-copy" initial="hidden" animate="visible" custom={0.26} variants={reveal}>
-              Dedicated to compassionate pediatric consultations and quality child healthcare, supporting the wellbeing of every child.
+              Surya Hospital, located in Manjakuppam, Cuddalore, Tamil Nadu, provides pediatric consultations, child healthcare and pulmonology services for children and adults.
             </motion.p>
             <motion.div className="hero-actions" initial="hidden" animate="visible" custom={0.32} variants={reveal}>
               <button type="button" className="button button-light" onClick={() => scrollTo('about')}>
