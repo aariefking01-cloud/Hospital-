@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://surya-healthcare.vercel.app/sitemap.xml
